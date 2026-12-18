@@ -2177,6 +2177,78 @@
       "template": "explainer",
       "prose_ref": "concepts/prose/tax-clienteles.md",
       "related": ["tax-shield", "entity-choice", "lease-accounting"]
+    },
+    {
+      "id": "tax-planning-strategies",
+      "domain": "tax",
+      "title": "Tax Planning Strategies (The 5 Levers)",
+      "tier": "reference",
+      "sources": [
+        { "book": "scholes-wolfson", "chapters": ["1", "2"], "primary": true }
+      ],
+      "template": "explainer",
+      "prose_ref": "concepts/prose/tax-planning-strategies.md",
+      "related": ["deferred-tax", "international-tax", "tax-comp", "entity-choice", "tax-clienteles", "ma-tax", "tax-rates"]
+    },
+    {
+      "id": "tax-rates",
+      "domain": "tax",
+      "title": "Marginal, Average, and Effective Tax Rates",
+      "tier": "core",
+      "sources": [
+        { "book": "scholes-wolfson", "chapters": ["1", "2"], "primary": true }
+      ],
+      "template": "formula",
+      "prose_ref": "concepts/prose/tax-rates.md",
+      "related": ["tax-planning-strategies", "tax-shield", "deferred-tax", "tax-savings-vehicles"]
+    },
+    {
+      "id": "tax-savings-vehicles",
+      "domain": "tax",
+      "title": "Savings Vehicles & Traditional vs. Roth Arbitrage",
+      "tier": "core",
+      "sources": [
+        { "book": "scholes-wolfson", "chapters": ["3"], "primary": true }
+      ],
+      "template": "formula",
+      "prose_ref": "concepts/prose/tax-savings-vehicles.md",
+      "related": ["tvm", "tax-rates", "tax-planning-strategies", "capital-gains-tax"]
+    },
+    {
+      "id": "capital-gains-tax",
+      "domain": "tax",
+      "title": "Capital Gains Tax Planning (Deferral, Harvesting & Basis)",
+      "tier": "reference",
+      "sources": [
+        { "book": "scholes-wolfson", "chapters": ["3", "12"], "primary": true }
+      ],
+      "template": "explainer",
+      "prose_ref": "concepts/prose/capital-gains-tax.md",
+      "related": ["tax-planning-strategies", "tax-savings-vehicles", "estate-gift-tax"]
+    },
+    {
+      "id": "estate-gift-tax",
+      "domain": "tax",
+      "title": "Estate, Gift & Wealth Transfer Tax Planning",
+      "tier": "reference",
+      "sources": [
+        { "book": "scholes-wolfson", "chapters": ["18"], "primary": true }
+      ],
+      "template": "explainer",
+      "prose_ref": "concepts/prose/estate-gift-tax.md",
+      "related": ["capital-gains-tax", "entity-choice", "tax-planning-strategies"]
+    },
+    {
+      "id": "corp-formation-distributions",
+      "domain": "tax",
+      "title": "Corporate Formation (§351), Distributions & Liquidations",
+      "tier": "reference",
+      "sources": [
+        { "book": "scholes-wolfson", "chapters": ["4", "13"], "primary": true }
+      ],
+      "template": "explainer",
+      "prose_ref": "concepts/prose/corp-formation-distributions.md",
+      "related": ["entity-choice", "ma-tax", "tax-comp", "deferred-tax"]
     }
   ]
 }

@@ -159,6 +159,12 @@ Book IDs match `docs/reference/bibliography.md`.
 | ma-tax | scholes-wolfson Ch. 14 | — |
 | international-tax | scholes-wolfson Ch. 11 | — |
 | tax-clienteles | scholes-wolfson Ch. 6 | — |
+| tax-planning-strategies | scholes-wolfson Ch. 1–2 | — |
+| tax-rates | scholes-wolfson Ch. 1–2 | — |
+| tax-savings-vehicles | scholes-wolfson Ch. 3 | — |
+| capital-gains-tax | scholes-wolfson Ch. 3, 12 | — |
+| estate-gift-tax | scholes-wolfson Ch. 18 | — |
+| corp-formation-distributions | scholes-wolfson Ch. 4, 13 | — |
 
 ## Macro / Behavioral / Reference-Only
 

@@ -2068,5 +2068,93 @@
         "primary": true
       }
     ]
+  },
+  "tax-planning-strategies": {
+    "title": "Tax Planning Strategies (The 5 Levers)",
+    "domain": "tax",
+    "tier": "reference",
+    "sources": [
+      {
+        "book": "scholes-wolfson",
+        "chapters": [
+          "1",
+          "2"
+        ],
+        "primary": true
+      }
+    ]
+  },
+  "tax-rates": {
+    "title": "Marginal, Average, and Effective Tax Rates",
+    "domain": "tax",
+    "tier": "core",
+    "sources": [
+      {
+        "book": "scholes-wolfson",
+        "chapters": [
+          "1",
+          "2"
+        ],
+        "primary": true
+      }
+    ]
+  },
+  "tax-savings-vehicles": {
+    "title": "Savings Vehicles & Traditional vs. Roth Arbitrage",
+    "domain": "tax",
+    "tier": "core",
+    "sources": [
+      {
+        "book": "scholes-wolfson",
+        "chapters": [
+          "3"
+        ],
+        "primary": true
+      }
+    ]
+  },
+  "capital-gains-tax": {
+    "title": "Capital Gains Tax Planning (Deferral, Harvesting & Basis)",
+    "domain": "tax",
+    "tier": "reference",
+    "sources": [
+      {
+        "book": "scholes-wolfson",
+        "chapters": [
+          "3",
+          "12"
+        ],
+        "primary": true
+      }
+    ]
+  },
+  "estate-gift-tax": {
+    "title": "Estate, Gift & Wealth Transfer Tax Planning",
+    "domain": "tax",
+    "tier": "reference",
+    "sources": [
+      {
+        "book": "scholes-wolfson",
+        "chapters": [
+          "18"
+        ],
+        "primary": true
+      }
+    ]
+  },
+  "corp-formation-distributions": {
+    "title": "Corporate Formation (§351), Distributions & Liquidations",
+    "domain": "tax",
+    "tier": "reference",
+    "sources": [
+      {
+        "book": "scholes-wolfson",
+        "chapters": [
+          "4",
+          "13"
+        ],
+        "primary": true
+      }
+    ]
   }
 }
